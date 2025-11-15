@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №2</title>
+
+    <!-- Підключення зовнішнього CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Вбудований CSS через <style> -->
+    <style>
+        /* Стилізація radio-кнопок */
+        input[type="radio"] {
+            width: 20px;
+            height: 20px;
+            accent-color: crimson; /* колір вибраної кнопки */
+        }
+
+        input[type="radio"]:checked + label {
+            font-weight: bold;
+            color: crimson;
+        }
+
+        /* Блок з відносним позиціонуванням */
+        .position-box {
+            position: relative;
+            width: 200px;
+            height: 80px;
+            background: rgb(233, 233, 233);
+            border: 2px solid #555;
+            margin-bottom: 20px;
+        }
+
+        .position-item {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            padding: 5px 10px;
+            background: #89aaca;
+        }
+
+        /* Float приклад */
+        .float-img {
+            float: right;
+            width: 120px;
+            margin-left: 10px;
+            border: 3px solid #555;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Лабораторна робота №2</h1>
+
+<!-- INLINE style приклад -->
+<p style="color: darkblue; font-size: 20px;">
+    Це приклад inline-стилю.
+</p>
+
+<hr>
+
+<h2>1. Радіо-перемикачі зі стилізацією</h2>
+
+<input type="radio" id="opt1" name="radio">
+<label for="opt1">Варіант 1</label><br>
+
+<input type="radio" id="opt2" name="radio">
+<label for="opt2">Варіант 2</label><br>
+
+<input type="radio" id="opt3" name="radio">
+<label for="opt3">Варіант 3</label><br>
+
+
+<hr>
+
+<h2>2. Приклад позиціонування</h2>
+<div class="position-box">
+    <div class="position-item">Kharkiv NURE</div>
+</div>
+
+<hr>
+
+<h2>3. Приклад float</h2>
+
+<img class="float-img" src="images.jpg" alt="img">
+<p>
+     Логотип ХНУРЕ є офіційним символом Харківського національного університету 
+    радіоелектроніки. Він містить характерні елементи, що відображають 
+    технічну спрямованість університету та його зв’язок з інформаційними 
+    технологіями. Емблема часто використовується у навчальних матеріалах, 
+    документації, презентаціях та офіційних ресурсах вишу.
+</p>
+
+<div style="clear: both;"></div>
+
+<hr>
+
+<h2>4. FLEXBOX із правильним порядком (3–4–1–2 на екрані)</h2>
+
+<div class="flex-container">
+    <div class="item item1">1</div>
+    <div class="item item2">2</div>
+    <div class="item item3">3</div>
+    <div class="item item4">4</div>
+</div>
+
+</body>
+</html>

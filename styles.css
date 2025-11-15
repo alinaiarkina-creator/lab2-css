@@ -1,0 +1,28 @@
+/* Контейнер Flexbox */
+.flex-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px;
+    background: #777;
+}
+
+/* Блоки */
+.item {
+    width: 80px;
+    height: 80px;
+    font-size: 30px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+/* Порядок у HTML: 1,2,3,4 */
+/* Порядок відображення — як на картинці: 3,4,1,2 */
+
+.item1 { background: green;   order: 3; }
+.item2 { background: blue;    order: 4; }
+.item3 { background: blue;    order: 1; }
+.item4 { background: red;     order: 2; }
